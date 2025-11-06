@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "estoquest",
+    "slug": "snack-b2283b01-df32-4c9a-a6c6-4bc44ff6674b",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.danielpplm.snackb2283b01df324c9aa6c64bc44ff6674b"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "8c2c8eb8-abdc-4428-bf8b-88e0fa222155"
+      }
+    }
+  }
+}
